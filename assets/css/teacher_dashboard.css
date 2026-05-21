@@ -1,0 +1,220 @@
+/* ========================================
+   DASHBOARD DOCENTE - ACCESOS DIRECTOS
+   ======================================== */
+
+/* Panel de accesos rápidos */
+.teacher-quick-panel {
+    margin-top: 40px;
+    padding: 0;
+}
+
+.teacher-quick-head {
+    padding: 25px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-bottom: 2px solid #dee2e6;
+    border-radius: 12px 12px 0 0;
+}
+
+.teacher-quick-head span.academic-kicker {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #0d47a1;
+    margin-bottom: 8px;
+}
+
+.teacher-quick-head h2 {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin: 0;
+}
+
+/* Grid de accesos directos */
+.teacher-shortcut-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    padding: 25px;
+    background: white;
+    border-radius: 0 0 12px 12px;
+}
+
+/* Tarjeta de acceso directo */
+.teacher-shortcut-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border-left: 4px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.teacher-shortcut-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(ellipse at top right, rgba(255, 255, 255, 0.4), transparent);
+    pointer-events: none;
+}
+
+.teacher-shortcut-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Iconos de accesos */
+.teacher-shortcut-icon {
+    font-size: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    opacity: 0.85;
+}
+
+/* Contenido de accesos */
+.teacher-shortcut-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.teacher-shortcut-content strong {
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.teacher-shortcut-content span {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.teacher-shortcut-content small {
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
+/* Colores por tono */
+.teacher-shortcut-card.tone-primary {
+    background: linear-gradient(135deg, #0d47a1 0%, #1565c0 100%);
+    color: white;
+    border-left-color: #0a3a80;
+}
+
+.teacher-shortcut-card.tone-primary:hover {
+    background: linear-gradient(135deg, #0b3fa0 0%, #1454a8 100%);
+}
+
+.teacher-shortcut-card.tone-success {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    color: white;
+    border-left-color: #1e8449;
+}
+
+.teacher-shortcut-card.tone-success:hover {
+    background: linear-gradient(135deg, #218838 0%, #1bb88a 100%);
+}
+
+.teacher-shortcut-card.tone-danger {
+    background: linear-gradient(135deg, #dc3545 0%, #e83e8c 100%);
+    color: white;
+    border-left-color: #b82a3a;
+}
+
+.teacher-shortcut-card.tone-danger:hover {
+    background: linear-gradient(135deg, #c82333 0%, #d6327a 100%);
+}
+
+.teacher-shortcut-card.tone-info {
+    background: linear-gradient(135deg, #17a2b8 0%, #20c997 100%);
+    color: white;
+    border-left-color: #138496;
+}
+
+.teacher-shortcut-card.tone-info:hover {
+    background: linear-gradient(135deg, #138496 0%, #1ab88a 100%);
+}
+
+.teacher-shortcut-card.tone-purple {
+    background: linear-gradient(135deg, #6f42c1 0%, #8e44ad 100%);
+    color: white;
+    border-left-color: #5a3697;
+}
+
+.teacher-shortcut-card.tone-purple:hover {
+    background: linear-gradient(135deg, #633ba0 0%, #7d3c98 100%);
+}
+
+.teacher-shortcut-card.tone-teal {
+    background: linear-gradient(135deg, #20c997 0%, #00bfa5 100%);
+    color: white;
+    border-left-color: #1a9b7a;
+}
+
+.teacher-shortcut-card.tone-teal:hover {
+    background: linear-gradient(135deg, #1ab88a 0%, #00ad94 100%);
+}
+
+.teacher-shortcut-card.tone-secondary {
+    background: linear-gradient(135deg, #495057 0%, #6c757d 100%);
+    color: white;
+    border-left-color: #343a40;
+}
+
+.teacher-shortcut-card.tone-secondary:hover {
+    background: linear-gradient(135deg, #3f464d 0%, #5f6870 100%);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .teacher-shortcut-grid {
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .teacher-shortcut-card {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .teacher-shortcut-icon {
+        font-size: 2rem;
+    }
+
+    .teacher-shortcut-content strong {
+        font-size: 1.2rem;
+    }
+
+    .teacher-shortcut-content span {
+        font-size: 0.85rem;
+    }
+
+    .teacher-quick-head {
+        padding: 15px;
+    }
+
+    .teacher-quick-head h2 {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .teacher-shortcut-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+}
